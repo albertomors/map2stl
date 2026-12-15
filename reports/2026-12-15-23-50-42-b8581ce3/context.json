@@ -1,0 +1,112 @@
+{
+  "message": "Giza Pyramids, Egypt",
+  "at": "2026-12-15T23:50:40.195Z",
+  "app": {
+    "version": "1.0.2",
+    "url": "https://map2stl.pages.dev/#16.29/29.98523/31.210688/-14.7/11"
+  },
+  "view": "map",
+  "map": {
+    "center": [
+      31.21068812908254,
+      29.98523041801853
+    ],
+    "zoom": 16.288136338360104,
+    "bearing": -14.700000000000047,
+    "pitch": 10.75
+  },
+  "selection": null,
+  "drawing": null,
+  "fetching": false,
+  "data": null,
+  "fetch": null,
+  "layers": [],
+  "scales": {
+    "terrain": 1.5,
+    "heights": 1
+  },
+  "edits": {},
+  "selected": null,
+  "camera": null,
+  "export": null,
+  "official": null,
+  "models": {
+    "byKind": {},
+    "stored": 0
+  },
+  "hints": {
+    "select": "Selecting and editing become available when the detailed data arrives.",
+    "edits": "No edits",
+    "modelTask": ""
+  },
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "language": "pt-BR",
+    "screen": {
+      "width": 1920,
+      "height": 1080,
+      "pixelRatio": 1
+    },
+    "window": {
+      "width": 1920,
+      "height": 911
+    },
+    "webgl": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "maxTextureSize": 16384
+    }
+  },
+  "console": [
+    {
+      "at": "2026-12-15T23:48:30.549Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-15T23:48:47.739Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-15T23:48:49.176Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-15T23:49:24.432Z",
+      "level": "warn",
+      "message": "Image \"ferry_terminal\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-15T23:49:24.432Z",
+      "level": "warn",
+      "message": "Image \"atm\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-15T23:49:24.433Z",
+      "level": "warn",
+      "message": "Image \"office\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-15T23:49:24.433Z",
+      "level": "warn",
+      "message": "Image \"gate\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-15T23:49:24.534Z",
+      "level": "warn",
+      "message": "Image \"brownfield\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-15T23:49:26.203Z",
+      "level": "warn",
+      "message": "Image \"sports_centre\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-15T23:49:26.270Z",
+      "level": "warn",
+      "message": "Image \"theme_park\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    }
+  ]
+}
