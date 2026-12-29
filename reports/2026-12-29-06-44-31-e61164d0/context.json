@@ -1,0 +1,303 @@
+{
+  "message": "search doesn work",
+  "at": "2026-12-29T06:44:31.069Z",
+  "app": {
+    "version": "1.0.2",
+    "url": "https://map2stl.pages.dev/#8.76/51.6349/8.3513"
+  },
+  "view": "map",
+  "map": {
+    "center": [
+      8.351261950696198,
+      51.63486454549809
+    ],
+    "zoom": 8.764609767878271,
+    "bearing": 0,
+    "pitch": 0
+  },
+  "selection": {
+    "kind": "hexagon",
+    "center": [
+      8.379738568155416,
+      51.69419958874432
+    ],
+    "halfWidth": 1535.4661589667353,
+    "halfHeight": 1535.4661589667353,
+    "rotation": 0
+  },
+  "drawing": null,
+  "fetching": false,
+  "data": {
+    "detail": "full",
+    "status": "",
+    "layers": [
+      {
+        "layer": "buildings",
+        "count": 3661,
+        "detail": "5% real heights, 2% shaped roofs"
+      },
+      {
+        "layer": "structures",
+        "count": 6,
+        "detail": "5 wall, 1 mast"
+      },
+      {
+        "layer": "roads",
+        "count": 620,
+        "detail": "94.4 km, 29 on bridges"
+      },
+      {
+        "layer": "railways",
+        "count": 0,
+        "detail": "0.0 km"
+      },
+      {
+        "layer": "paved",
+        "count": 29,
+        "detail": "11 parking, 9 soccer, 4 tennis, 2 equestrian"
+      },
+      {
+        "layer": "water",
+        "count": 120,
+        "detail": "21 areas, 99 streams"
+      },
+      {
+        "layer": "green",
+        "count": 173,
+        "detail": "61 meadow, 51 forest, 23 scrub, 14 grass"
+      },
+      {
+        "layer": "surfaces",
+        "count": 0,
+        "detail": ""
+      },
+      {
+        "layer": "trees",
+        "count": 55,
+        "detail": "2 single, 53 forests, 101.8 ha"
+      }
+    ],
+    "terrain": {
+      "source": "AWS Terrain Tiles",
+      "min": 73.63671875,
+      "max": 94.00390625,
+      "grid": [
+        520,
+        451
+      ],
+      "zoom": 14
+    },
+    "seaFloor": null
+  },
+  "fetch": {
+    "parts": [
+      {
+        "km2": 8.17,
+        "buildings": 3724,
+        "predictedKb": 4595
+      }
+    ],
+    "answered": [
+      {
+        "kb": 5184,
+        "cached": false,
+        "server": "maps.mail.ru",
+        "tries": 2,
+        "answeredS": 21.565800000071526
+      }
+    ],
+    "bytes": 5184432,
+    "cached": false,
+    "done": true,
+    "server": "maps.mail.ru"
+  },
+  "layers": [
+    "buildings",
+    "structures",
+    "roads",
+    "paved",
+    "water",
+    "green",
+    "trees"
+  ],
+  "scales": {
+    "terrain": 1.5,
+    "heights": 1
+  },
+  "edits": {},
+  "selected": null,
+  "camera": null,
+  "export": null,
+  "official": {
+    "source": null,
+    "loading": false,
+    "tried": 0,
+    "inUse": 0,
+    "card": null,
+    "status": ""
+  },
+  "models": {
+    "byKind": {},
+    "stored": 0
+  },
+  "hints": {
+    "select": "Click a building, tree, bridge, street, river or park to edit it.",
+    "edits": "No edits",
+    "modelTask": ""
+  },
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "language": "de",
+    "screen": {
+      "width": 1920,
+      "height": 1080,
+      "pixelRatio": 1
+    },
+    "window": {
+      "width": 1874,
+      "height": 956
+    },
+    "webgl": {
+      "vendor": "Google Inc. (AMD)",
+      "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "maxTextureSize": 16384
+    }
+  },
+  "console": [
+    {
+      "at": "2026-12-29T06:29:46.143Z",
+      "level": "warn",
+      "message": "[cently:rd:site] failed to patch window.location setter TypeError: Cannot redefine property: location\nTypeError: Cannot redefine property: location\n    at Object.defineProperty (<anonymous>)\n    at chrome-extension://caiblelclndcckfafdaggpephhgfpoip/redirectionChainSiteScript.js:1:1867\n    at chrome-extension://caiblelclndcckfafdaggpephhgfpoip/redirectionChainSiteScript.js:1:2646\n    at chrome-extension://caiblelclndcckfafdaggpephhgfpoip/redirectionChainSiteScript.js:1:2650"
+    },
+    {
+      "at": "2026-12-29T06:29:55.646Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:29:57.166Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:29:57.531Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:30:30.067Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:30:35.227Z",
+      "level": "warn",
+      "message": "Image \"bollard\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:35.232Z",
+      "level": "warn",
+      "message": "Image \"swimming_pool\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:35.241Z",
+      "level": "warn",
+      "message": "Image \"cycle_barrier\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:35.241Z",
+      "level": "warn",
+      "message": "Image \"gate\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:35.246Z",
+      "level": "warn",
+      "message": "Image \"sports_centre\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:35.261Z",
+      "level": "warn",
+      "message": "Image \"office\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:35.275Z",
+      "level": "warn",
+      "message": "Image \"equestrian\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:38.629Z",
+      "level": "warn",
+      "message": "Image \"lift_gate\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:38.729Z",
+      "level": "warn",
+      "message": "Image \"athletics\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:38.749Z",
+      "level": "warn",
+      "message": "Image \"bicycle_parking\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:30:41.146Z",
+      "level": "warn",
+      "message": "Image \"running\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:32:53.452Z",
+      "level": "warn",
+      "message": "Image \"recycling\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:32:53.467Z",
+      "level": "warn",
+      "message": "Image \"shooting\" could not be loaded. Please make sure you have added the image before it is needed with map.addImage(), resolved it with map.setMissingStyleImageResolver(), or included it in a \"sprite\" property in your style."
+    },
+    {
+      "at": "2026-12-29T06:33:04.203Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:35:55.226Z",
+      "level": "uncaught",
+      "message": "ResizeObserver loop completed with undelivered notifications."
+    },
+    {
+      "at": "2026-12-29T06:42:22.935Z",
+      "level": "uncaught",
+      "message": "ResizeObserver loop completed with undelivered notifications."
+    },
+    {
+      "at": "2026-12-29T06:42:24.146Z",
+      "level": "uncaught",
+      "message": "ResizeObserver loop completed with undelivered notifications."
+    },
+    {
+      "at": "2026-12-29T06:42:25.161Z",
+      "level": "uncaught",
+      "message": "ResizeObserver loop completed with undelivered notifications."
+    },
+    {
+      "at": "2026-12-29T06:42:49.924Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:43:25.543Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:43:55.074Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    },
+    {
+      "at": "2026-12-29T06:44:18.678Z",
+      "level": "warn",
+      "message": "Search failed TypeError: Failed to fetch\nTypeError: Failed to fetch\n    at h (https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6558)\n    at https://map2stl.pages.dev/assets/index-BKaal-b-.js:37:6888"
+    }
+  ]
+}
